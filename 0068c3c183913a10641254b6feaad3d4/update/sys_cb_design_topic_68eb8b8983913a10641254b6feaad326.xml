@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_design_topic">
+    <sys_cb_design_topic action="INSERT_OR_UPDATE">
+        <compiled_topic display_value="View Open NeedIt Records">54eb8b8983913a10641254b6feaad320</compiled_topic>
+        <design_definition>{"type":"FlowTopic","triggers":[{"type":"Trigger","name":"a3ff38fb8b5542a8888ab781fed8a0f9","triggerType":"request","applicability":{"type":"Applicability","mode":"script","value":"true"},"id":"a3ff38fb8b5542a8888ab781fed8a0f9"}],"goals":[{"name":"primary","trigger_id":"a3ff38fb8b5542a8888ab781fed8a0f9","nodes":[{"type":"StartGoal","goal_id":"primary","greeting_msg":{"type":"String","mode":"string","value":""},"id":"88e098c8435a4b2e9db80cb08d5b71f8","name":"Start","expert_mode":false},{"type":"TerminateGoal","goal_id":"primary","confirmation_msg":{"type":"String","mode":"string","value":""},"id":"759fd8f71e9c4f1689857c03e6ac5426","name":"End","expert_mode":false}],"edges":[{"type":"Edge","source_node_id":"88e098c8435a4b2e9db80cb08d5b71f8","target_node_id":"759fd8f71e9c4f1689857c03e6ac5426","id":"a4687b3b7bcd490e996f83950a90126f"}],"id":"primary"}],"script_variables":[{"type":"String","name":"LiveAgent_application","value":{"type":"String","mode":"string"},"list":false,"id":"355bc6c8bae548d5898d6edf286a7d05","formatType":"text","secure":false,"sensitive":false,"aiInput":false}],"glide_variables":[{"type":"Reference","table":"sys_user","auto_select":false,"id":"current-user","name":"user","formatType":"text","secure":false,"sensitive":false,"aiInput":false,"list":false}],"applicability":{"type":"Applicability","mode":"script","value":"true"},"roles":[],"scope":"0068c3c183913a10641254b6feaad3d4","domain":"global","topic_type":"STANDARD","channels":[],"dialog_acts_enabled":false,"id":"6879c7c183913a10641254b6feaad31e","name":"View Open NeedIt Records","key_phrases":["View Open NeedIt Records","NeedIt Request","need something"],"nlu_provider":"","nlu_model":"","nlu_model_label":"","nlu_intent":"","nlu_intent_label":"","flexible_conversation_switching":false,"autopilot_topic":false,"design_categories":[],"triggerable_by_notification":false,"description":"Topic allows users to view their open NeedIt records","model_type":"nlu_keyword","foundational":false,"modify_confirmation_enabled":false,"context_profiles":[],"title":"View Open NeedIt Records","library":false,"readOnly":false,"nluMapping":"[]"}</design_definition>
+        <design_topic_id>6879c7c183913a10641254b6feaad31e</design_topic_id>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "88e098c8435a4b2e9db80cb08d5b71f8": {
+          "id": "88e098c8435a4b2e9db80cb08d5b71f8",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "759fd8f71e9c4f1689857c03e6ac5426": {
+          "id": "759fd8f71e9c4f1689857c03e6ac5426",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "a4687b3b7bcd490e996f83950a90126f",
+          "edgeType": "Edge",
+          "source": "88e098c8435a4b2e9db80cb08d5b71f8",
+          "target": "759fd8f71e9c4f1689857c03e6ac5426",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "355bc6c8bae548d5898d6edf286a7d05": {
+      "id": "355bc6c8bae548d5898d6edf286a7d05",
+      "name": "LiveAgent_application",
+      "value": {
+        "mode": "simple",
+        "value": null
+      },
+      "varType": "script",
+      "category": "vaVars"
+    },
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    }
+  }
+}</graph>
+        <name>View Open NeedIt Records</name>
+        <sys_class_name>sys_cb_design_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-17 13:44:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>68eb8b8983913a10641254b6feaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FlowTopic</sys_name>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1811524_needit_0">0068c3c183913a10641254b6feaad3d4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">0068c3c183913a10641254b6feaad3d4</sys_scope>
+        <sys_update_name>sys_cb_design_topic_68eb8b8983913a10641254b6feaad326</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-17 13:44:19</sys_updated_on>
+        <type>FlowTopic</type>
+    </sys_cb_design_topic>
+</record_update>
